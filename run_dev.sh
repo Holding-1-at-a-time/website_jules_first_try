@@ -1,0 +1,1 @@
+npm run dev > dev_output.log 2>&1
