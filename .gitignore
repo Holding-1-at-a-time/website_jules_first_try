@@ -1,2 +1,9 @@
 node_modules
 .next
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+
+.early.coverage
+.env.local

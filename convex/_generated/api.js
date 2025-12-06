@@ -1,20 +1,23 @@
 /* eslint-disable */
-import * as clusterPages from "../clusterPages.ts";
-import * as pillarPages from "../pillarPages.ts";
-import * as reviews from "../reviews.ts";
+/**
+ * Generated `api` utility.
+ *
+ * THIS CODE IS AUTOMATICALLY GENERATED.
+ *
+ * To regenerate, run `npx convex dev`.
+ * @module
+ */
 
-export const api = {
-  clusterPages: {
-    createClusterPage: clusterPages.createClusterPage,
-    getByPillarAndSlug: clusterPages.getByPillarAndSlug,
-    updateClusterRelationships: clusterPages.updateClusterRelationships,
-  },
-  pillarPages: {
-    createPillarPage: pillarPages.createPillarPage,
-    getBySlug: pillarPages.getBySlug,
-    getWithClusters: pillarPages.getWithClusters,
-  },
-  reviews: {
-    createReview: reviews.createReview,
-  },
-};
+import { anyApi, componentsGeneric } from "convex/server";
+
+/**
+ * A utility for referencing Convex functions in your app's API.
+ *
+ * Usage:
+ * ```js
+ * const myFunctionReference = api.myModule.myFunction;
+ * ```
+ */
+export const api = anyApi;
+export const internal = anyApi;
+export const components = componentsGeneric();
